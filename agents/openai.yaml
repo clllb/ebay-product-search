@@ -1,0 +1,4 @@
+interface:
+  display_name: "eBay Product Search"
+  short_description: "Search eBay products and export reports"
+  default_prompt: "Use $ebay-product-search to search eBay by keyword, export structured results, and build an HTML price report."
